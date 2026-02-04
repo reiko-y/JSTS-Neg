@@ -75,9 +75,7 @@ key, value (値) の詳細は以下の通りです。
   拡張対象とした JSTS のインスタンスにおける _sentence_pair_id_
 - `pair_id_in_group`(integer):
   同一の JSTS インスタンスから拡張して作成した JSTS-Neg インスタンスの集合 (グループ) における id 。
-  ある JSTS インスタンス $i$ から作成した JSTS-Neg インスタンスの集合
-  $I^{\prime}=\{i^{\prime}_{1}, i^{\prime}_{2}, i^{\prime}_{3}, \dots i^{\prime}_{n} \}$
-  における $i^{\prime}_{k}$ の添字 $k$ が _pair_id_in_group_ に相当する。
+  ある JSTS インスタンス $i$ から作成した JSTS-Neg インスタンスの集合 $`I^{\prime}=\{i^{\prime}_{1}, i^{\prime}_{2}, i^{\prime}_{3}, \dots i^{\prime}_{n} \}`$ における $i^{\prime}_{k}$ の添字 $k$ が _pair_id_in_group_ に相当する。
   拡張対象とした JSTS のインスタンスの _pair_id_in_group_ は 0 としている。
 - `type` (string):
   文1と文2の組み合わせに関する種類。
@@ -102,9 +100,7 @@ key, value (値) の詳細は以下の通りです。
   否定を含む文における値は以下の形式。
   - `neg_id_in_jsts_sentence` (integer):
     1 つの JSTS の文から作成した否定を含む文の集合における id 。
-    ある JSTS の文 (文1と文2のいずれか) $s$ から作成した 否定を含む文の集合
-    $S^{\prime}=\{s^{\prime}_{1}, s^{\prime}_{2}, s^{\prime}_{3}, \dots s^{\prime}_{n} \}$
-    における $s^{\prime}_{k}$ の添字 $k$ が _neg_id_in_jsts_sentence_ に相当する。
+    ある JSTS の文 (文1と文2のいずれか) $s$ から作成した 否定を含む文の集合 $`S^{\prime}=\{s^{\prime}_{1}, s^{\prime}_{2}, s^{\prime}_{3}, \dots s^{\prime}_{n} \}`$ における $s^{\prime}_{k}$ の添字 $k$ が _neg_id_in_jsts_sentence_ に相当する。
   - `neg_position` (string): 否定要素の位置。値は以下のいずれか 1 つ。
     - `end`: 文末
     - `mid`: 文の途中

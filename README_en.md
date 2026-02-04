@@ -73,8 +73,7 @@ The details of the keys and values are as follows:
   _sentence_pair_id_ of the corresponding instance in JSTS that was used for augmentation
 - `pair_id_in_group`(integer):
   id within the group of JSTS-Neg instances derived from the same JSTS instance.
-  If a JSTS instance $i$ is augmented into a set of JSTS-Neg instances
-  $I^{\prime}=\{i^{\prime}_{1}, i^{\prime}_{2}, i^{\prime}_{3}, \dots, i^{\prime}_{n} \}$, then the index $k$ of $i^{\prime}_{k}$ corresponds to _pair_id_in_group_.
+  If a JSTS instance $i$ is augmented into a set of JSTS-Neg instances $`I^{\prime}=\{i^{\prime}_{1}, i^{\prime}_{2}, i^{\prime}_{3}, \dots, i^{\prime}_{n} \}`$, then the index $k$ of $i^{\prime}_{k}$ corresponds to _pair_id_in_group_.
   The original JSTS instance used for augmentation has _pair_id_in_group_ set to 0.
 - `type` (string):
   type of the sentence pair based on negation presence.
@@ -98,8 +97,7 @@ The format of the values for `sentence1` and `sentence2` is as follows:
   If the sentence contains negation, the value is the object with the following fields:
   - `neg_id_in_jsts_sentence` (integer):
     id within the set of sentences derived from a single JSTS sentence.
-    Given a JSTS sentence $s$ (either a premise or hypothesis) augmented into a set
-    $S^{\prime}=\{s^{\prime}_{1}, s^{\prime}_{2}, s^{\prime}_{3}, \dots, s^{\prime}_{n} \}$, the index $k$ of $s^{\prime}_{k}$ corresponds to _neg_id_in_jsts_sentence_.
+    Given a JSTS sentence $s$ (either a premise or hypothesis) augmented into a set $`S^{\prime}=\{s^{\prime}_{1}, s^{\prime}_{2}, s^{\prime}_{3}, \dots, s^{\prime}_{n} \}`$, the index $k$ of $s^{\prime}_{k}$ corresponds to _neg_id_in_jsts_sentence_.
   - `neg_position` (string): position of the negation cue in the sentence.
     Possible values:
     - `end`: end of the sentence
