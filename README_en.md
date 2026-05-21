@@ -161,11 +161,17 @@ The JSTS-Neg dataset and source code are distributed under the following license
 If you use this repository in your work, please reference the following paper.
 
 ```bibtex
-@inproceedings{yuasa-et-al-anlp2026,
-  title={否定理解能力を評価するための日本語意味的類似度計算データセットの構築},
-  author={湯浅令子 and 加藤芳秀 and 松原茂樹},
-  booktitle={言語処理学会第32回年次大会発表論文集},
-  year={2026},
-  note={in Japanese},
+@inproceedings{yuasa-etal-2026-jsts,
+  title = {JSTS-Neg: Japanese Semantic Textual Similarity Dataset for Evaluating Negation Understanding Ability},
+  author = {Yuasa, Reiko and Kato, Yoshihide and Matsubara, Shigeki},
+  booktitle = {Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)},
+  month = {May},
+  year = {2026},
+  pages = {12031--12041},
+  address = {Palma, Mallorca, Spain},
+  publisher = {European Language Resources Association (ELRA)},
+  editor = {Piperidis, Stelios and Bel, Núria and van den Heuvel, Henk and Ide, Nancy and Krek, Simon and Toral, Antonio},
+  doi = {10.63317/4rywvofmkvff},
+  abstract = {Negation is a common linguistic phenomenon in natural language. Thus, datasets and benchmarks focused on negation are being constructed to evaluate the negation understanding abilities of language models. Negation is especially crucial when estimating the semantic similarity between sentences because it inverses their meaning. Although semantic textual similarity (STS) is one of the useful tasks to evaluate the abilities of large language models (LLMs), few STS datasets focus on negation. In this research, we introduce JSTS-Neg, a new Japanese STS dataset focusing on negation. Most instances in JSTS-Neg include negations and they are composed of both clausal and sub-clausal negations to reflect a variety of negation types. Moreover, JSTS-Neg consists of negation minimal pairs that only differ in the presence or absence of a negation cue. We evaluate the performance of existing LLMs on JSTS-Neg using negation minimal pairs to explore their abilities and limitations in understanding negation. LLMs tend to predict the similarity of two sentences ignoring negation cues in specific settings.}
 }
 ```

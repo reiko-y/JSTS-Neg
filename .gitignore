@@ -56,3 +56,6 @@ annotations/jsts-neg-annotation-targets/*.jsonl
 
 # JSTS original annotation target
 annotations/jsts-orig-annotation-targets/*.jsonl
+
+# JSTS-Neg llm_filtering_output
+logs/llm_filtering_output/llm_all/
