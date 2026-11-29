@@ -24,10 +24,10 @@ The JSTS-Neg dataset is stored in the [data/jsts-neg-v1.3/](./data/jsts-neg-v1.3
 
 ## Dataset Statistics
 
-|                          | Training | Validation |  Test  |
-| ------------------------ | -------: | ---------: | -----: |
-| STS Instance             |    4,673 |      1,177 |  1,175 |
-| Minimal Pair of Negation |    5,835 |      1,475 |  1,457 |
+|                          | Training | Validation |  Test |
+| ------------------------ | -------: | ---------: | ----: |
+| STS Instance             |    4,673 |      1,177 | 1,175 |
+| Minimal Pair of Negation |    5,835 |      1,475 | 1,457 |
 
 For the detail of "minimal pair of negation", please refer to [our paper](#paper).
 
@@ -97,7 +97,7 @@ The format of the values for `sentence1` and `sentence2` is as follows:
   If the sentence contains negation, the value is the object with the following fields:
   - `neg_id_in_jsts_sentence` (integer):
     id within the set of sentences derived from a single JSTS sentence.
-    Given a JSTS sentence $s$ (either a premise or hypothesis) augmented into a set $`S^{\prime}=\{s^{\prime}_{1}, s^{\prime}_{2}, s^{\prime}_{3}, \dots, s^{\prime}_{n} \}`$, the index $k$ of $s^{\prime}_{k}$ corresponds to _neg_id_in_jsts_sentence_.
+    Given a JSTS sentence $s$ (either sentence1 or sentence2) augmented into a set $`S^{\prime}=\{s^{\prime}_{1}, s^{\prime}_{2}, s^{\prime}_{3}, \dots, s^{\prime}_{n} \}`$, the index $k$ of $s^{\prime}_{k}$ corresponds to _neg_id_in_jsts_sentence_.
   - `neg_position` (string): position of the negation cue in the sentence.
     Possible values:
     - `end`: end of the sentence
