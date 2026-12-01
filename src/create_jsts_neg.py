@@ -381,7 +381,7 @@ class JSTSNegDataset:
                 sentence2 = NegSentence(
                     sentence=jsts_instance.sentence2, neg=None
                 )
-                median_label = neg_instance.labels.get_median_label()
+                median_label = jsts_instance.labels.get_median_label()
                 new_instance_by_jsts = JSTSNegInstance(
                     id=id,
                     jsts_sentence_pair_id=jsts_instance.original_sentence_pair_id,
@@ -390,7 +390,7 @@ class JSTSNegDataset:
                     sentence1=sentence1,
                     sentence2=sentence2,
                     gold_label=median_label,
-                    annotator_labels=neg_instance.labels.get_count_by_label(),
+                    annotator_labels=jsts_instance.labels.get_count_by_label(),
                 )
                 return_list.append(new_instance_by_jsts)
                 id += 1
